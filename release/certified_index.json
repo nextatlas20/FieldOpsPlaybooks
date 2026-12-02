@@ -1,0 +1,11 @@
+{
+  "release": "2026-spring",
+  "certified": [
+    "fleet-audit",
+    "invoice-recon",
+    "site-access",
+    "vendor-onboarding",
+    "warehouse-sync"
+  ],
+  "count": 5
+}
