@@ -1,0 +1,4 @@
+name: fleet-audit
+owner: oyelaran
+version: 2.1.0
+summary: Audit vehicle readiness before dispatch.
