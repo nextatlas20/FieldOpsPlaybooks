@@ -1,0 +1,4 @@
+name: warehouse-sync
+owner: chen
+version: 3.0.0
+summary: Synchronise depot stock counts with the warehouse service.
